@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Higipeso | Balanças Eletrônicas e Refrigeração em Franca - SP</title>
+  <meta name="description" content="Desde 1994 em Franca - SP. Vendas, consertos e assistência técnica especializada em balanças eletrônicas, fatiadores e refrigeração comercial." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800&family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            display: ['Barlow', 'system-ui', 'sans-serif'],
+            mono: ['IBM Plex Mono', 'monospace'],
+          },
+          colors: {
+            brand: {
+              green: '#0F7A3A',
+              greenDark: '#095427',
+              greenLight: '#E8F5EE',
+              ink: '#161B18',
+              slate: '#262E2A',
+              cream: '#F7F6F2',
+              sand: '#ECEAE2',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .bg-grid-pattern {
+      background-image: linear-gradient(to right, rgba(22, 27, 24, 0.04) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(22, 27, 24, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+  </style>
+</head>
+<body class="bg-brand-cream text-brand-ink antialiased selection:bg-brand-green selection:text-white">
+
+  <!-- Topbar Comercial (com os dois telefones oficiais da banner) -->
+  <div class="bg-brand-ink text-white text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 text-stone-300">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
+        <span>Tradição desde 1994 · Bairro Estação, Franca - SP</span>
+      </div>
+      <div class="flex items-center gap-4 font-mono">
+        <a href="tel:+551637225617" class="hover:text-emerald-400 transition">Tel: (16) 3722-5617</a>
+        <span class="text-white/25">|</span>
+        <a href="tel:+551630260309" class="hover:text-emerald-400 transition">(16) 3026-0309</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Principal com Logotipo Oficial Reconstruído em Alta Definição -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      
+      <!-- LOGOTIPO OFICIAL HIGIPESO (Peso-padrão cromado + H verde + IGIPESO) -->
+      <a href="#inicio" class="flex items-center gap-2 group" aria-label="Higipeso Balanças Eletrônicas e Refrigeração">
+        <svg class="h-14 w-auto" viewBox="0 0 360 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <!-- Gradiente metálico cromado para o peso-padrão -->
+            <linearGradient id="chromeBody" x1="12" y1="8" x2="66" y2="82" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#E5E7EB"/>
+              <stop offset="28%" stop-color="#FFFFFF"/>
+              <stop offset="52%" stop-color="#9CA3AF"/>
+              <stop offset="78%" stop-color="#F3F4F6"/>
+              <stop offset="100%" stop-color="#6B7280"/>
+            </linearGradient>
+            <linearGradient id="chromeTop" x1="20" y1="4" x2="58" y2="22" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F9FAFB"/>
+              <stop offset="50%" stop-color="#D1D5DB"/>
+              <stop offset="100%" stop-color="#9CA3AF"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Peso-padrão de aferição (lado esquerdo, exatamente como na banner) -->
+          <!-- Cabeça cilíndrica do peso -->
+          <rect x="21" y="6" width="36" height="13" rx="5" fill="url(#chromeTop)" stroke="#4B5563" stroke-width="1.2"/>
+          <ellipse cx="39" cy="9" rx="16" ry="3.5" fill="#FFFFFF" opacity="0.75"/>
+          <!-- Pescoço do peso -->
+          <rect x="27" y="18" width="24" height="6" fill="#9CA3AF" stroke="#4B5563" stroke-width="1"/>
+          <!-- Corpo principal do peso -->
+          <path d="M16 28C16 25.5 18 24 20.5 24H57.5C60 24 62 25.5 62 28L64 76C64 79.5 61 82 57.5 82H20.5C17 82 14 79.5 14 76L16 28Z" fill="url(#chromeBody)" stroke="#4B5563" stroke-width="1.3"/>
+          <!-- Reflexo vertical cromado -->
+          <path d="M24 26H31L30 80H23L24 26Z" fill="#FFFFFF" opacity="0.55"/>
+
+          <!-- Letra "H" verde-esmeralda com contorno branco sobreposta ao peso -->
+          <text x="16" y="66" font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-size="50" fill="#0F7A3A" stroke="#FFFFFF" stroke-width="4.5" paint-order="stroke">H</text>
+
+          <!-- "IGIPESO" em tipografia serifada/pesada e contorno nítido -->
+          <text x="72" y="64" font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-size="45" letter-spacing="1.5" fill="#161B18">IGIPESO</text>
+
+          <!-- Subtítulo oficial da banner -->
+          <text x="74" y="79" font-family="'Barlow', sans-serif" font-weight="800" font-size="11.5" letter-spacing="0.8" fill="#0F7A3A">BALANÇAS ELETRÔNICAS E REFRIGERAÇÃO</text>
+        </svg>
+      </a>
+
+      <!-- Menu de Navegação -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-stone-700">
+        <a href="#servicos" class="hover:text-brand-green transition">Vendas &amp; Serviços</a>
+        <a href="#equipamentos" class="hover:text-brand-green transition">Equipamentos</a>
+        <a href="#sobre" class="hover:text-brand-green transition">A Empresa</a>
+        <a href="#segmentos" class="hover:text-brand-green transition">Segmentos</a>
+        <a href="#faq" class="hover:text-brand-green transition">Dúvidas</a>
+        <a href="#contato" class="hover:text-brand-green transition">Localização</a>
+      </nav>
+
+      <!-- CTA Header -->
+      <div class="flex items-center gap-3">
+        <a href="#orcamento" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-brand-green hover:bg-brand-greenDark text-white font-semibold text-sm transition shadow-sm">
+          Solicitar Orçamento
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section (Visual de site comercial completo, assimétrico e sem genéricos) -->
+  <section id="inicio" class="relative bg-grid-pattern border-b border-stone-200 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14 lg:py-20 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      
+      <!-- Coluna Esquerda (7 cols) -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-brand-greenLight border border-brand-green/20 text-brand-greenDark text-xs font-bold uppercase tracking-wider">
+          Assistência Técnica Especializada · Franca e Região
+        </div>
+
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-[54px] font-extrabold text-brand-ink leading-[1.06] tracking-tight">
+          Vendas, consertos e manutenção de <span class="text-brand-green">balanças e refrigeração</span> comercial.
+        </h1>
+
+        <p class="text-stone-600 text-base sm:text-lg max-w-2xl leading-relaxed">
+          Há mais de 30 anos atendendo açougues, padarias, supermercados, restaurantes e indústrias em Franca. Equipamentos precisos no balcão e bancada técnica ágil para o seu comércio não parar.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+          <a href="#orcamento" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-lg bg-brand-green hover:bg-brand-greenDark text-white font-bold text-base transition shadow-md">
+            Pedir Orçamento pelo WhatsApp
+          </a>
+          <a href="tel:+551637225617" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-lg bg-white hover:bg-stone-100 text-brand-ink border border-stone-300 font-semibold text-base transition">
+            Ligar: (16) 3722-5617
+          </a>
+        </div>
+
+        <!-- Faixa de Credibilidade Integrada -->
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-stone-300/80 max-w-xl">
+          <div>
+            <p class="font-display font-extrabold text-2xl sm:text-3xl text-brand-ink">Desde 1994</p>
+            <p class="text-xs text-stone-500 font-medium">Tradição comprovada em Franca</p>
+          </div>
+          <div>
+            <p class="font-display font-extrabold text-2xl sm:text-3xl text-brand-green">4 Frentes</p>
+            <p class="text-xs text-stone-500 font-medium">Venda, conserto, locação e frio</p>
+          </div>
+          <div>
+            <p class="font-display font-extrabold text-2xl sm:text-3xl text-brand-ink">B2B &amp; Varejo</p>
+            <p class="text-xs text-stone-500 font-medium">Comércio e indústria local</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coluna Direita (5 cols) - Painel Técnico de Atendimento -->
+      <div class="lg:col-span-5">
+        <div class="bg-white rounded-2xl border border-stone-200 shadow-xl overflow-hidden">
+          <!-- Cabeçalho escuro inspirado na faixa da banner oficial -->
+          <div class="bg-brand-ink text-white px-6 py-4 flex items-center justify-between border-b-4 border-brand-green">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-widest text-emerald-400 block">Atendimento Direto</span>
+              <h2 class="font-display font-bold text-lg">Central de Orçamentos e Oficina</h2>
+            </div>
+            <span class="px-2.5 py-1 rounded bg-white/10 font-mono text-xs text-stone-200">Franca/SP</span>
+          </div>
+
+          <!-- Formulário Prático -->
+          <form id="heroForm" class="p-6 space-y-4">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wide text-stone-600 mb-1.5">Nome ou Estabelecimento</label>
+              <input id="h-nome" type="text" required placeholder="Ex.: Padaria Estação / Carlos" class="w-full px-3.5 py-2.5 rounded-lg bg-brand-cream border border-stone-300 text-sm focus:outline-none focus:border-brand-green focus:bg-white transition" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wide text-stone-600 mb-1.5">Tipo de Solicitação</label>
+              <select id="h-servico" class="w-full px-3.5 py-2.5 rounded-lg bg-brand-cream border border-stone-300 text-sm focus:outline-none focus:border-brand-green focus:bg-white transition">
+                <option value="Conserto / Assistência Técnica de Balança">Conserto / Assistência Técnica de Balança</option>
+                <option value="Compra de Balança Eletrônica ou Fatiador">Compra de Balança Eletrônica ou Fatiador</option>
+                <option value="Manutenção / Equipamento de Refrigeração">Refrigeração Comercial (Balcão / Câmara)</option>
+                <option value="Locação de Balança para Inventário">Locação de Balança para Inventário</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wide text-stone-600 mb-1.5">Equipamento ou Problema</label>
+              <input id="h-detalhe" type="text" placeholder="Ex.: Balança etiquetadora 30kg ou fatiador de frios" class="w-full px-3.5 py-2.5 rounded-lg bg-brand-cream border border-stone-300 text-sm focus:outline-none focus:border-brand-green focus:bg-white transition" />
+            </div>
+
+            <button type="submit" class="w-full py-3.5 px-5 rounded-lg bg-brand-green hover:bg-brand-greenDark text-white font-bold text-sm uppercase tracking-wider transition shadow-sm cursor-pointer">
+              Enviar para o WhatsApp da Higipeso
+            </button>
+
+            <div class="pt-2 border-t border-stone-100 flex items-center justify-between text-xs text-stone-500 font-mono">
+              <span>(16) 3722-5617</span>
+              <span>(16) 3026-0309</span>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Seção 2: Serviços Principais (Layout editorial assimétrico 5 + 7 colunas, evitando "3 cards iguais") -->
+  <section id="servicos" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-24">
+    <div class="grid lg:grid-cols-12 gap-10 items-start">
+      
+      <!-- Coluna Lateral Fixa -->
+      <div class="lg:col-span-5 lg:sticky lg:top-28 space-y-5">
+        <span class="font-mono text-xs font-bold uppercase tracking-widest text-brand-green">O Que Fazemos</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-ink leading-tight">
+          Soluções completas para pesagem, corte e refrigeração no seu negócio.
+        </h2>
+        <p class="text-stone-600 text-base leading-relaxed">
+          Unimos venda consultiva de equipamentos comerciais e assistência técnica própria em Franca, garantindo que o seu estabelecimento tenha suporte rápido na compra e no pós-venda.
+        </p>
+        <div class="p-5 rounded-xl bg-brand-sand border border-stone-300/70 space-y-2">
+          <p class="font-display font-bold text-brand-ink text-base">Precisa de atendimento urgente?</p>
+          <p class="text-xs text-stone-600">Fale direto com nossa bancada técnica para agilizar o diagnóstico do seu equipamento.</p>
+          <a href="https://wa.me/551630260309?text=Ol%C3%A1%2C%20Higipeso!%20Preciso%20de%20atendimento%20t%C3%A9cnico%20urgente." target="_blank" rel="noopener" class="inline-block pt-1 text-sm font-bold text-brand-green hover:underline">
+            Chamar técnico no WhatsApp →
+          </a>
+        </div>
+      </div>
+
+      <!-- Lista Detalhada de 4 Soluções -->
+      <div class="lg:col-span-7 space-y-5">
+        
+        <div class="bg-white rounded-xl p-6 sm:p-7 border border-stone-200 hover:border-brand-green/50 transition shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="px-2.5 py-1 rounded bg-brand-greenLight text-brand-greenDark font-mono text-xs font-bold">01 · ASSISTÊNCIA TÉCNICA</span>
+            <span class="text-xs font-semibold text-stone-400">Oficina &amp; Atendimento Local</span>
+          </div>
+          <h3 class="font-display font-bold text-2xl text-brand-ink mb-2">Conserto, Revisão e Calibração de Balanças</h3>
+          <p class="text-stone-600 text-sm sm:text-base leading-relaxed mb-4">
+            Manutenção corretiva e preventiva em balanças comerciais, etiquetadoras, de plataforma e industriais. Diagnóstico de célula de carga, display, teclado, fonte e aferição de precisão para evitar perdas na pesagem e paradas no atendimento.
+          </p>
+          <a href="https://wa.me/551630260309?text=Ol%C3%A1%2C%20Higipeso!%20Gostaria%20de%20or%C3%A7amento%20para%20conserto%2Fmanuten%C3%A7%C3%A3o%20de%20balan%C3%A7a." target="_blank" rel="noopener" class="text-sm font-bold text-brand-green hover:text-brand-greenDark">
+            Solicitar orçamento de manutenção →
+          </a>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 sm:p-7 border border-stone-200 hover:border-brand-green/50 transition shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="px-2.5 py-1 rounded bg-stone-100 text-brand-ink font-mono text-xs font-bold">02 · VENDAS COMERCIAIS</span>
+            <span class="text-xs font-semibold text-stone-400">Novos &amp; Reposição</span>
+          </div>
+          <h3 class="font-display font-bold text-2xl text-brand-ink mb-2">Balanças Eletrônicas e Fatiadores</h3>
+          <p class="text-stone-600 text-sm sm:text-base leading-relaxed mb-4">
+            Comercialização de balanças de balcão, impressoras de etiquetas, balanças de recebimento/plataforma e fatiadores de frios dimensionados para a rotina real de açougues, padarias, mercados e cozinhas.
+          </p>
+          <a href="https://wa.me/551630260309?text=Ol%C3%A1%2C%20Higipeso!%20Quero%20cotar%20a%20compra%20de%20balan%C3%A7a%20ou%20fatiador." target="_blank" rel="noopener" class="text-sm font-bold text-brand-green hover:text-brand-greenDark">
+            Consultar modelos disponíveis →
+          </a>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 sm:p-7 border border-stone-200 hover:border-brand-green/50 transition shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="px-2.5 py-1 rounded bg-stone-100 text-brand-ink font-mono text-xs font-bold">03 · REFRIGERAÇÃO</span>
+            <span class="text-xs font-semibold text-stone-400">Linha Comercial</span>
+          </div>
+          <h3 class="font-display font-bold text-2xl text-brand-ink mb-2">Refrigeração Comercial e Equipamentos</h3>
+          <p class="text-stone-600 text-sm sm:text-base leading-relaxed mb-4">
+            Soluções e assistência técnica voltadas a equipamentos de refrigeração para conservação segura de carnes, frios, laticínios, bebidas e insumos perecíveis do comércio alimentício.
+          </p>
+          <a href="https://wa.me/551630260309?text=Ol%C3%A1%2C%20Higipeso!%20Preciso%20de%20suporte%20em%20refrigera%C3%A7%C3%A3o%20comercial." target="_blank" rel="noopener" class="text-sm font-bold text-brand-green hover:text-brand-greenDark">
+            Falar sobre refrigeração →
+          </a>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 sm:p-7 border border-stone-200 hover:border-brand-green/50 transition shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="px-2.5 py-1 rounded bg-stone-100 text-brand-ink font-mono text-xs font-bold">04 · LOCAÇÃO</span>
+            <span class="text-xs font-semibold text-stone-400">Inventário &amp; Eventos</span>
+          </div>
+          <h3 class="font-display font-bold text-2xl text-brand-ink mb-2">Locação de Balanças sob Demanda</h3>
+          <p class="text-stone-600 text-sm sm:text-base leading-relaxed mb-4">
+            Aluguel rápido de balanças para balanço de estoque, inventários periódicos, feiras ou cobertura imediata enquanto o seu equipamento principal passa por revisão.
+          </p>
+          <a href="https://wa.me/551630260309?text=Ol%C3%A1%2C%20Higipeso!%20Gostaria%20de%20cotar%20loca%C3%A7%C3%A3o%20de%20balan%C3%A7as." target="_blank" rel="noopener" class="text-sm font-bold text-brand-green hover:text-brand-greenDark">
+            Cotar locação →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção 3: Linha de Equipamentos (Vitrine de Especificações) -->
+  <section id="equipamentos" class="bg-white border-y border-stone-200 py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-brand-green">Catálogo Técnico</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-ink mt-1">Equipamentos que vendemos e damos manutenção</h2>
+        </div>
+        <a href="#orcamento" class="text-sm font-bold text-brand-green hover:underline">Não achou seu modelo? Consulte nossa equipe →</a>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="p-5 rounded-xl bg-brand-cream border border-stone-200 flex flex-col justify-between">
+          <div>
+            <span class="font-mono text-[11px] text-stone-500 uppercase">Até 15kg / 30kg</span>
+            <h3 class="font-display font-bold text-lg text-brand-ink mt-1">Balanças Etiquetadoras</h3>
+            <p class="text-xs text-stone-600 mt-2 leading-relaxed">Com impressor térmico integrado para padarias, açougues, hortifrútis e autosserviço.</p>
+          </div>
+          <span class="mt-4 pt-3 border-t border-stone-200 text-xs font-semibold text-brand-green">Venda &amp; Manutenção</span>
+        </div>
+
+        <div class="p-5 rounded-xl bg-brand-cream border border-stone-200 flex flex-col justify-between">
+          <div>
+            <span class="font-mono text-[11px] text-stone-500 uppercase">50kg a 300kg+</span>
+            <h3 class="font-display font-bold text-lg text-brand-ink mt-1">Balanças de Plataforma</h3>
+            <p class="text-xs text-stone-600 mt-2 leading-relaxed">Para conferência de mercadorias, estoque, depósitos, agropecuárias e indústrias.</p>
+          </div>
+          <span class="mt-4 pt-3 border-t border-stone-200 text-xs font-semibold text-brand-green">Venda, Locação &amp; Oficina</span>
+        </div>
+
+        <div class="p-5 rounded-xl bg-brand-cream border border-stone-200 flex flex-col justify-between">
+          <div>
+            <span class="font-mono text-[11px] text-stone-500 uppercase">Corte de Frios</span>
+            <h3 class="font-display font-bold text-lg text-brand-ink mt-1">Fatiadores Comerciais</h3>
+            <p class="text-xs text-stone-600 mt-2 leading-relaxed">Fatiadores manuais e automáticos em inox para frios, queijos e embutidos em alta demanda.</p>
+          </div>
+          <span class="mt-4 pt-3 border-t border-stone-200 text-xs font-semibold text-brand-green">Venda &amp; Assistência</span>
+        </div>
+
+        <div class="p-5 rounded-xl bg-brand-cream border border-stone-200 flex flex-col justify-between">
+          <div>
+            <span class="font-mono text-[11px] text-stone-500 uppercase">Conservação</span>
+            <h3 class="font-display font-bold text-lg text-brand-ink mt-1">Refrigeração Comercial</h3>
+            <p class="text-xs text-stone-600 mt-2 leading-relaxed">Balcões refrigerados, expositores e sistemas de frio para operação alimentícia.</p>
+          </div>
+          <span class="mt-4 pt-3 border-t border-stone-200 text-xs font-semibold text-brand-green">Suporte Especializado</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção 4: Sobre a Higipeso (Autoridade local desde 1994) -->
+  <section id="sobre" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-24">
+    <div class="bg-brand-ink text-white rounded-2xl p-8 sm:p-12 lg:p-14 grid lg:grid-cols-12 gap-8 items-center border-b-8 border-brand-green">
+      <div class="lg:col-span-7 space-y-4">
+        <span class="font-mono text-xs uppercase tracking-widest text-emerald-400">História &amp; Confiança</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold leading-tight">
+          Mais de três décadas ao lado do comerciante francano.
+        </h2>
+        <p class="text-stone-300 text-sm sm:text-base leading-relaxed">
+          Fundada em 1994, a <strong class="text-white">Higipeso Balanças Eletrônicas e Refrigeração</strong> construiu sua reputação no bairro Estação atendendo quem depende de precisão no dia a dia. Aqui você fala direto com quem entende do equipamento, sem empurroterapia e com transparência no orçamento.
+        </p>
+      </div>
+
+      <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+        <div class="p-5 rounded-xl bg-white/5 border border-white/10">
+          <p class="font-display font-extrabold text-3xl text-emerald-400">+30</p>
+          <p class="text-xs text-stone-300 mt-1">Anos de experiência técnica em Franca</p>
+        </div>
+        <div class="p-5 rounded-xl bg-white/5 border border-white/10">
+          <p class="font-display font-extrabold text-3xl text-white">100%</p>
+          <p class="text-xs text-stone-300 mt-1">Foco em operação comercial e industrial</p>
+        </div>
+        <div class="col-span-2 p-5 rounded-xl bg-white/5 border border-white/10">
+          <p class="font-mono text-xs text-emerald-400 uppercase">Endereço em Franca - SP</p>
+          <p class="text-sm text-white font-semibold mt-1">Rua Voluntários da Franca, 355 · Bairro Estação</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção 5: Segmentos Atendidos -->
+  <section id="segmentos" class="max-w-7xl mx-auto px-4 sm:px-6 pb-16 lg:pb-24">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="font-mono text-xs font-bold uppercase tracking-widest text-brand-green">Segmentos Atendidos</span>
+      <h2 class="font-display text-3xl font-extrabold text-brand-ink mt-1">Quem confia no trabalho da Higipeso</h2>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3.5 text-center">
+      <div class="bg-white p-4 rounded-xl border border-stone-200 font-bold text-sm text-brand-ink">Açougues &amp; Casas de Carne</div>
+      <div class="bg-white p-4 rounded-xl border border-stone-200 font-bold text-sm text-brand-ink">Padarias &amp; Confeitarias</div>
+      <div class="bg-white p-4 rounded-xl border border-stone-200 font-bold text-sm text-brand-ink">Supermercados &amp; Mercearias</div>
+      <div class="bg-white p-4 rounded-xl border border-stone-200 font-bold text-sm text-brand-ink">Hortifrútis &amp; Sacolões</div>
+      <div class="bg-white p-4 rounded-xl border border-stone-200 font-bold text-sm text-brand-ink">Restaurantes &amp; Cozinhas</div>
+      <div class="bg-white p-4 rounded-xl border border-stone-200 font-bold text-sm text-brand-ink">Indústrias &amp; Transportadoras</div>
+    </div>
+  </section>
+
+  <!-- Seção 6: FAQ + Formulário Completo de Orçamento -->
+  <section id="orcamento" class="bg-white border-t border-stone-200 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12">
+      
+      <!-- FAQ (6 cols) -->
+      <div id="faq" class="lg:col-span-6 space-y-5">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-brand-green">Perguntas Frequentes</span>
+          <h2 class="font-display text-3xl font-extrabold text-brand-ink mt-1">Dúvidas comuns antes de chamar</h2>
+        </div>
+
+        <div class="space-y-3" id="faq-container">
+          <div class="border border-stone-200 rounded-xl overflow-hidden">
+            <button type="button" class="faq-toggle w-full text-left px-5 py-4 font-bold text-brand-ink text-sm sm:text-base flex items-center justify-between bg-brand-cream/60">
+              <span>Vocês atendem balanças de quais marcas?</span>
+              <span class="font-mono text-brand-green text-lg">+</span>
+            </button>
+            <div class="faq-content hidden px-5 py-4 text-sm text-stone-600 bg-white border-t border-stone-100">
+              Trabalhamos com venda e assistência das principais marcas comerciais do mercado (como Ramuza, Toledo, Filizola, Urano, UPX e similares). Informe o modelo no WhatsApp para confirmarmos peças e prazo.
+            </div>
+          </div>
+
+          <div class="border border-stone-200 rounded-xl overflow-hidden">
+            <button type="button" class="faq-toggle w-full text-left px-5 py-4 font-bold text-brand-ink text-sm sm:text-base flex items-center justify-between bg-brand-cream/60">
+              <span>Vocês também consertam fatiadores de frios e refrigeração?</span>
+              <span class="font-mono text-brand-green text-lg">+</span>
+            </button>
+            <div class="faq-content hidden px-5 py-4 text-sm text-stone-600 bg-white border-t border-stone-100">
+              Sim. Além de balanças eletrônicas, a Higipeso atua com vendas e assistência técnica em equipamentos comerciais, fatiadores e linha de refrigeração.
+            </div>
+          </div>
+
+          <div class="border border-stone-200 rounded-xl overflow-hidden">
+            <button type="button" class="faq-toggle w-full text-left px-5 py-4 font-bold text-brand-ink text-sm sm:text-base flex items-center justify-between bg-brand-cream/60">
+              <span>Como funciona a locação de balanças para inventário?</span>
+              <span class="font-mono text-brand-green text-lg">+</span>
+            </button>
+            <div class="faq-content hidden px-5 py-4 text-sm text-stone-600 bg-white border-t border-stone-100">
+              Você informa a capacidade necessária e o período de uso (dias ou semanas) e preparamos o equipamento revisado para retirada ou entrega em Franca.
+            </div>
+          </div>
+
+          <div class="border border-stone-200 rounded-xl overflow-hidden">
+            <button type="button" class="faq-toggle w-full text-left px-5 py-4 font-bold text-brand-ink text-sm sm:text-base flex items-center justify-between bg-brand-cream/60">
+              <span>Quais são os telefones e endereço da Higipeso em Franca?</span>
+              <span class="font-mono text-brand-green text-lg">+</span>
+            </button>
+            <div class="faq-content hidden px-5 py-4 text-sm text-stone-600 bg-white border-t border-stone-100">
+              Estamos na Rua Voluntários da Franca, 355 (Bairro Estação, Franca - SP). Telefones: (16) 3722-5617 e (16) 3026-0309.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulário de Contato / Localização (6 cols) -->
+      <div id="contato" class="lg:col-span-6">
+        <div class="bg-brand-cream rounded-2xl p-6 sm:p-8 border border-stone-300 space-y-5">
+          <div>
+            <span class="font-mono text-xs font-bold uppercase tracking-widest text-brand-green">Contato Rápido</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-brand-ink mt-1">Peça seu orçamento sem compromisso</h2>
+            <p class="text-sm text-stone-600 mt-1">Preencha abaixo para iniciar o atendimento direto no WhatsApp da loja.</p>
+          </div>
+
+          <form id="footerForm" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-stone-700 mb-1">Seu Nome / Empresa</label>
+                <input id="f-nome" type="text" required placeholder="Ex.: Mercado Central" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-stone-300 text-sm focus:outline-none focus:border-brand-green" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-stone-700 mb-1">Assunto</label>
+                <select id="f-assunto" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-stone-300 text-sm focus:outline-none focus:border-brand-green">
+                  <option value="Assistência Técnica / Conserto">Assistência Técnica / Conserto</option>
+                  <option value="Compra de Equipamento">Compra de Equipamento</option>
+                  <option value="Refrigeração Comercial">Refrigeração Comercial</option>
+                  <option value="Locação de Balança">Locação de Balança</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Mensagem / Modelo do Equipamento</label>
+              <textarea id="f-msg" rows="3" placeholder="Descreva rapidamente o que você precisa..." class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-stone-300 text-sm focus:outline-none focus:border-brand-green"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 rounded-lg bg-brand-green hover:bg-brand-greenDark text-white font-bold text-sm uppercase tracking-wider transition cursor-pointer">
+              Abrir Conversa no WhatsApp
+            </button>
+          </form>
+
+          <div class="pt-4 border-t border-stone-300 grid sm:grid-cols-2 gap-3 text-xs text-stone-600">
+            <div>
+              <strong class="text-brand-ink block">Endereço:</strong>
+              Rua Voluntários da Franca, 355<br />Bairro Estação · Franca - SP
+            </div>
+            <div>
+              <strong class="text-brand-ink block">Telefones:</strong>
+              (16) 3722-5617<br />(16) 3026-0309
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Rodapé Institucional -->
+  <footer class="bg-brand-ink text-stone-400 py-10 border-t-4 border-brand-green">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <div class="px-3 py-1.5 rounded bg-brand-green text-white font-serif font-black text-xl tracking-wider">
+          HIGIPESO
+        </div>
+        <div class="text-xs">
+          <p class="text-white font-semibold">Balanças Eletrônicas e Refrigeração</p>
+          <p>Desde 1994 · Franca - SP</p>
+        </div>
+      </div>
+
+      <div class="text-xs font-mono text-center md:text-right space-y-1">
+        <p class="text-stone-200">(16) 3722-5617 · (16) 3026-0309</p>
+        <p>Rua Voluntários da Franca, 355 · Estação, Franca - SP</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a href="https://wa.me/551630260309?text=Ol%C3%A1%2C%20Higipeso!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp" class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-brand-green hover:bg-brand-greenDark text-white font-bold text-sm shadow-2xl transition">
+    <span class="w-2.5 h-2.5 rounded-full bg-white animate-pulse"></span>
+    WhatsApp
+  </a>
+
+  <script>
+    const WA_PHONE = '551630260309';
+
+    function sendToWhatsApp(nome, servico, detalhe) {
+      const texto = `Olá, Higipeso! Sou ${nome} (Franca/SP). Preciso de: ${servico}.${detalhe ? ' Detalhes: ' + detalhe : ''}`;
+      window.open(`https://wa.me/${WA_PHONE}?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
+    }
+
+    document.getElementById('heroForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      sendToWhatsApp(
+        document.getElementById('h-nome').value.trim(),
+        document.getElementById('h-servico').value,
+        document.getElementById('h-detalhe').value.trim()
+      );
+    });
+
+    document.getElementById('footerForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      sendToWhatsApp(
+        document.getElementById('f-nome').value.trim(),
+        document.getElementById('f-assunto').value,
+        document.getElementById('f-msg').value.trim()
+      );
+    });
+
+    document.querySelectorAll('.faq-toggle').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('span:last-child');
+        const isHidden = content.classList.contains('hidden');
+        content.classList.toggle('hidden');
+        icon.textContent = isHidden ? '−' : '+';
+      });
+    });
+  </script>
+</body>
+</html>
